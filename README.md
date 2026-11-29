@@ -28,7 +28,7 @@ sitepessoal/
 ├── content/                     Páginas em Markdown, um arquivo por idioma (nome.pt.md / nome.en.md)
 │   ├── _index.*.md              Página inicial (trajetória, contatos).
 │   ├── research/_index.*.md     Linhas de pesquisa e grupo HiPES.
-│   ├── projects.*.md            Projetos de pesquisa (lista vem de data/projetos.json).
+│   ├── (projects.*.md removido: Projetos agora é uma seção da página Pesquisa)
 │   ├── publications/_index.*.md Texto de abertura da lista de publicações (a lista vem do JSON).
 │   ├── teaching/_index.*.md     Ensino: tabelas por curso (shortcode ensino) + material.
 │   ├── courses/*.md             Páginas de material de cada disciplina.
@@ -63,6 +63,7 @@ sitepessoal/
 └── scripts/                     Ferramentas de manutenção (Python 3, só biblioteca padrão)
     ├── bib2json.py              .bib → data/publicacoes.json, com validação (--check só valida).
     ├── importar_pdfs.py         Pasta de PDFs soltos → renomeia/anexa, extrai título e gera rascunhos .bib.
+    ├── baixar_pdfs_externos.py  Baixa os PDFs de `pdfurl` do .bib para static/pdf/<chave>.pdf (valida que é PDF).
     ├── baixar_acervo.py         Baixa teses do Acervo Digital da UFPR para as entradas sem PDF.
     ├── youtube_para_json.py     Canal/playlist do YouTube → data/videos.json (títulos e vídeos novos).
     ├── siga_para_json.py        Listagens do SIGA (HTML) → data/ensino.json.
@@ -126,10 +127,21 @@ versões duplicadas, perde acentos/LaTeX e tem entradas erradas ou de terceiros.
 via `curl -LH "Accept: application/x-bibtex" https://doi.org/<DOI>`) como fonte principal e o Scholar apenas
 para **descobrir** o que falta (`--scholar google_citations.bib` usa o título/ano dele nos rascunhos).
 
+### PDFs hospedados fora (campo `pdfurl`)
+
+```bash
+python3 scripts/baixar_pdfs_externos.py --dry-run     # lista o que baixaria
+python3 scripts/baixar_pdfs_externos.py               # baixa para static/pdf/<chave>.pdf
+python3 scripts/bib2json.py                           # o link passa a apontar para a cópia local
+```
+
+Confere que o arquivo é PDF (não página de login) e nunca sobrescreve sem `--forcar`. Quando existe a cópia local,
+o `pdfurl` é ignorado (fica como reserva). Cuidado com direitos de PDFs de editoras.
+
 ### Teses e dissertações do Acervo Digital
 
 ```bash
-python3 scripts/baixar_acervo.py --dry-run     # lista o que baixaria
+python3 scripts/baixar_acervo.py --dry-run     # lista o que baixaria (se der erro de certificado SSL: acrescente --inseguro)
 python3 scripts/baixar_acervo.py               # baixa, confere o título na 1ª página e grava <chave>.pdf
 python3 scripts/baixar_acervo.py --buscar      # entradas sem handle: sugere candidatos pelo título
 python3 scripts/baixar_acervo.py --orientados "Zanata Alves"   # itens do Acervo que faltam no .bib

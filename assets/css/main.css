@@ -211,3 +211,6 @@ a:focus-visible {
 .palestra-meta { margin: 0 0 .2rem; color: var(--muted); font-size: .88rem; }
 .palestra-meta span + span::before { content: " · "; }
 .palestra-evento, .palestra-video { margin: .2rem 0; font-size: .95rem; }
+
+.home-talks { margin: 0 0 3rem; }
+.home-talks h2 { font-size: 1.35rem; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }

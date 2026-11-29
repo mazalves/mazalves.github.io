@@ -103,6 +103,12 @@
    "secao": "palestras",
    "titulo": "In-memory processing: Applications and Architectures — 12th IEEE CASS-RS Workshop (2022)",
    "titulo_en": "In-memory processing: Applications and Architectures — 12th IEEE CASS-RS Workshop (2022)"
+  },
+  {
+   "id": "D_LaK9SDrkg",
+   "secao": "palestras",
+   "titulo": "Quando a memória começa a processar — Palestra no JPM 2026 (GICS/UFPR)",
+   "titulo_en": "When memory starts to compute — JPM 2026 talk (GICS/UFPR)"
   }
  ]
 }

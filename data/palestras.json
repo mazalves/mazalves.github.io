@@ -8,7 +8,10 @@
    "local": "UFPR, Curitiba (PR)",
    "titulo": "Quando a memória começa a processar",
    "titulo_en": "When memory starts to compute",
-   "url": "https://jpm.ufpr.br/programacao/"
+   "url": "https://jpm.ufpr.br/programacao/",
+   "video": "D_LaK9SDrkg",
+   "resumo": "Limites da arquitetura von Neumann tradicional e alternativas que aproximam o processamento dos dados, como processamento perto dos dados (NDP) e em memória (PIM). Apresenta a VIMA, uma arquitetura de processamento vetorial integrada à memória, e discute desafios de hardware e software e aplicações em sistemas intensivos em dados, como bancos de dados.",
+   "resumo_en": "Limits of the traditional von Neumann architecture and alternatives that bring processing closer to data, such as near-data (NDP) and in-memory processing (PIM). Presents VIMA, a vector processing architecture integrated with memory, and discusses hardware and software challenges and applications in data-intensive systems such as databases."
   },
   {
    "data": "2024-11-22",

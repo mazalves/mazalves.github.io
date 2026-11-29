@@ -34,4 +34,14 @@
   </div>
 </section>
 
+<section class="home-talks">
+  <h2>{{ if $en }}Recent talks{{ else }}Palestras recentes{{ end }}</h2>
+  <ul class="feed-list">
+    {{ range first 3 (sort site.Data.palestras.palestras "data" "desc") }}
+    <li><time>{{ substr .data 0 4 }}</time> <a href="{{ (site.GetPage "/talks").RelPermalink }}">{{ if $en }}{{ .titulo_en | default .titulo }}{{ else }}{{ .titulo }}{{ end }}</a><br><small>{{ .evento }}</small></li>
+    {{ end }}
+  </ul>
+  <p><a href="{{ (site.GetPage "/talks").RelPermalink }}">{{ if $en }}All talks →{{ else }}Todas as palestras →{{ end }}</a></p>
+</section>
+
 {{ end }}

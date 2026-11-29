@@ -1,6 +1,7 @@
 ---
 title: "Pesquisa"
 description: "Pesquisa em arquitetura de computadores, computação de alto desempenho e sistemas de memória."
+aliases: ["/projects/"]
 ---
 
 
@@ -130,4 +131,6 @@ Veja as [palestras e seminários]({{< relref "talks" >}}) sobre processamento em
 
 ## Projetos
 
-Veja os [projetos de pesquisa]({{< relref "projects" >}}) em que atuei e atuo, incluindo o projeto PQ/CNPq sobre memórias inteligentes.
+Projetos de pesquisa com financiamento ou integração institucional (fonte: Lattes). Para incluir um projeto novo, edite `data/projetos.json`.
+
+{{< projetos >}}

@@ -1,6 +1,7 @@
 ---
 title: "Research"
 description: "Research in computer architecture, high-performance computing and memory systems."
+aliases: ["/en/projects/"]
 ---
 
 
@@ -130,4 +131,6 @@ See the [talks and seminars]({{< relref "talks" >}}) on processing in memory and
 
 ## Projects
 
-See the [research projects]({{< relref "projects" >}}) I have worked on, including the CNPq PQ project on smart memories.
+Funded or institutional research projects (source: Lattes). To add a project, edit `data/projetos.json`.
+
+{{< projetos >}}

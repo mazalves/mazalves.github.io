@@ -19,11 +19,11 @@ languages:
         - name: "Pesquisa"
           pageRef: "/research"
           weight: 2
-        - name: "Projetos"
-          pageRef: "/projects"
-          weight: 3
         - name: "Publicações"
           pageRef: "/publications"
+          weight: 3
+        - name: "Palestras"
+          pageRef: "/talks"
           weight: 4
         - name: "Ensino"
           pageRef: "/teaching"
@@ -50,11 +50,11 @@ languages:
         - name: "Research"
           pageRef: "/research"
           weight: 2
-        - name: "Projects"
-          pageRef: "/projects"
-          weight: 3
         - name: "Publications"
           pageRef: "/publications"
+          weight: 3
+        - name: "Talks"
+          pageRef: "/talks"
           weight: 4
         - name: "Teaching"
           pageRef: "/teaching"
