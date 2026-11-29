@@ -6,9 +6,10 @@
     <h3>{{ if $en }}{{ .titulo_en | default .titulo }}{{ else }}{{ .titulo }}{{ end }}</h3>
     <p class="projeto-meta">
       <span>{{ .inicio }}–{{ with .fim }}{{ . }}{{ else }}{{ if $en }}present{{ else }}atual{{ end }}{{ end }}</span>
-      <span>{{ .papel }}</span>
+      {{ with .papel }}<span>{{ . }}</span>{{ end }}
       {{ with .financiador }}<span>{{ . }}</span>{{ end }}
     </p>
+    {{ with (cond $en .status_en .status) }}<p class="projeto-status"><strong>{{ if $en }}Status:{{ else }}Situação:{{ end }}</strong> {{ . }}</p>{{ end }}
     {{ with (cond $en .resumo_en .resumo) }}<p>{{ . }}</p>{{ end }}
     {{ with .colaboradores }}<p class="projeto-colab"><strong>{{ if $en }}Collaborators:{{ else }}Colaboradores:{{ end }}</strong> {{ . }}</p>{{ end }}
   </article>

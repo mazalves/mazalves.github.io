@@ -202,3 +202,5 @@ a:focus-visible {
 .software-lang { font-size: .75rem; font-weight: 500; color: var(--muted); border: 1px solid currentColor; border-radius: 999px; padding: 0 .45rem; vertical-align: middle; }
 .software-links a + a::before { content: " · "; color: var(--muted); }
 .software-links a { text-decoration: none; }
+
+.projeto-status { font-size: .92rem; }

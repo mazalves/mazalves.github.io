@@ -2,6 +2,19 @@
  "_aviso": "Fonte: Lattes (projetos de pesquisa) + proposta do projeto PQ. Edite à mão; fim=null => em andamento. Para novos projetos, copie um bloco.",
  "projetos": [
   {
+   "inicio": 2026,
+   "fim": 2026,
+   "papel": "",
+   "financiador": "Finep / MCTI / FNDCT — Mais Inovação Brasil: Semicondutores (Linha Temática I)",
+   "titulo": "Proposta em parceria com a Moduhub Tecnologia (chamada Mais Inovação Brasil – Semicondutores)",
+   "titulo_en": "Proposal with Moduhub Tecnologia (Mais Inovação Brasil – Semiconductors call)",
+   "status": "Aprovado no resultado final da chamada (19/02/2026); sem recursos disponíveis para contratação.",
+   "status_en": "Approved in the call's final result (Feb 19, 2026); no funds were available for contracting.",
+   "resumo": "Projeto submetido pela Moduhub Tecnologia, com a UFPR como parceira, à seleção pública Mais Inovação Brasil – Semicondutores (Finep, subvenção econômica à inovação).",
+   "resumo_en": "Project submitted by Moduhub Tecnologia, with UFPR as partner, to the Mais Inovação Brasil – Semiconductors public call (Finep, innovation grant).",
+   "colaboradores": "Moduhub Tecnologia"
+  },
+  {
    "inicio": 2024,
    "fim": null,
    "papel": "Coordenador",
