@@ -1,0 +1,54 @@
+{
+ "_aviso": "Palestras, painéis e seminários. Edite à mão; mais recentes aparecem primeiro. 'video' = id do YouTube (opcional).",
+ "palestras": [
+  {
+   "data": "2026-11-04",
+   "tipo": "palestra",
+   "evento": "Jornada Paranaense de Microeletrônica (JPM 2026)",
+   "local": "UFPR, Curitiba (PR)",
+   "titulo": "Quando a memória começa a processar",
+   "titulo_en": "When memory starts to compute",
+   "url": "https://jpm.ufpr.br/programacao/"
+  },
+  {
+   "data": "2024-11-22",
+   "tipo": "palestra",
+   "evento": "I Encontro de Computação Avançada",
+   "local": "Sebrae Curitiba (PR)",
+   "titulo": "A revolução da computação paralela: parcerias academia-indústria na busca por soluções de alto desempenho",
+   "titulo_en": "The parallel computing revolution: academia–industry partnerships in the search for high-performance solutions",
+   "url": "https://computacaoavancada.com.br/"
+  },
+  {
+   "data": "2023-07-17",
+   "tipo": "palestra",
+   "evento": "ERAD-SP 2023 — 14ª Escola Regional de Alto Desempenho de São Paulo",
+   "local": "Unifesp, São José dos Campos (SP)",
+   "titulo": "Tipos de Memórias Inteligentes para Arquiteturas Pós Von-Neumann",
+   "titulo_en": "Smart Memories Flavors for Post-Von Neumann Architecture",
+   "url": "https://sites.google.com/view/erad-sp2023/home"
+  },
+  {
+   "data": "2022-11-03",
+   "tipo": "palestra",
+   "evento": "12th IEEE CASS Rio Grande do Sul Workshop (CASSW)",
+   "local": "UFRGS, Porto Alegre (RS)",
+   "titulo": "In-memory processing: Applications and Architectures",
+   "titulo_en": "In-memory processing: Applications and Architectures",
+   "url": "https://eventos.ifsul.edu.br/cassw-270388/",
+   "video": "0m5OiED6lCc"
+  },
+  {
+   "data": "2022-03-08",
+   "tipo": "seminario",
+   "evento": "Seminário do ForPPGC-PR",
+   "local": "Transmissão online (YouTube)",
+   "titulo": "Processamento em Memórias de Alto Desempenho",
+   "titulo_en": "High-Performance Processing in Memory",
+   "resumo": "Panorama histórico dos aceleradores de processamento perto dos dados (NDP), com foco nas arquiteturas propostas.",
+   "resumo_en": "A brief history of near-data processing accelerators, focusing on the architectures that have been proposed.",
+   "url": "https://web.inf.ufpr.br/forppgcc-pr/?p=456",
+   "video": "2bdtQr-MP5U"
+  }
+ ]
+}

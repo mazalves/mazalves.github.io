@@ -124,6 +124,10 @@ Minha pesquisa combina análise de arquitetura, desenvolvimento de soluções, e
 
 Conheça minha produção científica, incluindo artigos, trabalhos em conferências e outras contribuições, na página de [Publicações](/publications/).
 
+## Palestras
+
+Veja as [palestras e seminários]({{< relref "talks" >}}) sobre processamento em memória e arquitetura de computadores.
+
 ## Projetos
 
 Veja os [projetos de pesquisa]({{< relref "projects" >}}) em que atuei e atuo, incluindo o projeto PQ/CNPq sobre memórias inteligentes.

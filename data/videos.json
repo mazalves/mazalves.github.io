@@ -13,6 +13,11 @@
    "en": "Science outreach"
   },
   {
+   "id": "palestras",
+   "pt": "Palestras e seminários",
+   "en": "Talks and seminars"
+  },
+  {
    "id": "defesas",
    "pt": "Defesas de teses e dissertações",
    "en": "Thesis and dissertation defenses"
@@ -57,7 +62,7 @@
    "descricao_en": "Full course (playlist)."
   },
   {
-   "id": "sxqXdQ8v6Ys",
+   "id": "",
    "playlist": "PL_9px37PNj6oKFBXIBkVJEWcc0178yN3K",
    "secao": "cursos",
    "titulo": "Arquiteturas Avançadas (Tópicos em Arquitetura de Computadores)",
@@ -69,55 +74,35 @@
   {
    "id": "b1U_ywvIHpg",
    "secao": "divulgacao",
-   "titulo": "O que faz os celulares gastarem energia? l Episódio 20 (Nível I)",
-   "titulo_en": "O que faz os celulares gastarem energia? l Episódio 20 (Nível I)"
+   "titulo": "Divulgação científica sobre memórias inteligentes (1)",
+   "titulo_en": "Science outreach on smart memories (1)",
+   "titulo_auto": true
   },
   {
    "id": "ROZ7Let6DbY",
    "secao": "divulgacao",
-   "titulo": "Como deixar computadores mais rápidos? l Episódio 20 (NÍVEL II)",
-   "titulo_en": "Como deixar computadores mais rápidos? l Episódio 20 (NÍVEL II)"
+   "titulo": "Divulgação científica sobre memórias inteligentes (2)",
+   "titulo_en": "Science outreach on smart memories (2)",
+   "titulo_auto": true
   },
   {
    "id": "8rCjBDdiDas",
    "secao": "divulgacao",
-   "titulo": "Por que computadores com memórias inteligentes economizam energia?",
-   "titulo_en": "Por que computadores com memórias inteligentes economizam energia?"
+   "titulo": "Divulgação científica sobre memórias inteligentes (3)",
+   "titulo_en": "Science outreach on smart memories (3)",
+   "titulo_auto": true
   },
   {
-   "id": "Zj3_Geal5SM",
-   "secao": "novos",
-   "titulo": "PHYSICS-INFORMED LEARNED CONTROL FOR HEAVY-DUTY VEHICLE ECO-DRIVING UNDER REAL-TIMECONSTRAINTS,",
-   "titulo_en": "PHYSICS-INFORMED LEARNED CONTROL FOR HEAVY-DUTY VEHICLE ECO-DRIVING UNDER REAL-TIMECONSTRAINTS,",
-   "ano": 2026
+   "id": "2bdtQr-MP5U",
+   "secao": "palestras",
+   "titulo": "Processamento em Memórias de Alto Desempenho — Seminário ForPPGC-PR (08/03/2022)",
+   "titulo_en": "High-Performance Processing in Memory — ForPPGC-PR Seminar (Mar 8, 2022)"
   },
   {
-   "id": "4HTGCbjEODQ",
-   "secao": "novos",
-   "titulo": "Introdução ao Método Ágil Kanban",
-   "titulo_en": "Introdução ao Método Ágil Kanban",
-   "ano": 2024
-  },
-  {
-   "id": "gnJJrGQSYn8",
-   "secao": "novos",
-   "titulo": "Introdução a Documentação com Doxygen",
-   "titulo_en": "Introdução a Documentação com Doxygen",
-   "ano": 2024
-  },
-  {
-   "id": "w1l2T4wLYaM",
-   "secao": "novos",
-   "titulo": "Introdução a C++ e Orientação a Objeto",
-   "titulo_en": "Introdução a C++ e Orientação a Objeto",
-   "ano": 2024
-  },
-  {
-   "id": "yGwFN8MOiyU",
-   "secao": "novos",
-   "titulo": "Introdução à Git/GitHub",
-   "titulo_en": "Introdução à Git/GitHub",
-   "ano": 2024
+   "id": "0m5OiED6lCc",
+   "secao": "palestras",
+   "titulo": "In-memory processing: Applications and Architectures — 12th IEEE CASS-RS Workshop (2022)",
+   "titulo_en": "In-memory processing: Applications and Architectures — 12th IEEE CASS-RS Workshop (2022)"
   }
  ]
 }

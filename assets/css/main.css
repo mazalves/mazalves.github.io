@@ -204,3 +204,10 @@ a:focus-visible {
 .software-links a { text-decoration: none; }
 
 .projeto-status { font-size: .92rem; }
+
+/* Palestras */
+.palestra { margin: 1.4rem 0; padding-left: 1rem; border-left: 3px solid var(--accent); }
+.palestra h3 { margin: 0 0 .2rem; font-size: 1.1rem; }
+.palestra-meta { margin: 0 0 .2rem; color: var(--muted); font-size: .88rem; }
+.palestra-meta span + span::before { content: " · "; }
+.palestra-evento, .palestra-video { margin: .2rem 0; font-size: .95rem; }

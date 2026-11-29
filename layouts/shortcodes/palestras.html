@@ -1,0 +1,17 @@
+{{- /* Lista de palestras: data/palestras.json */ -}}
+{{- $en := eq site.Language.Lang "en" -}}
+<div class="palestras">
+{{- range sort site.Data.palestras.palestras "data" "desc" }}
+  {{- $d := .data | time }}
+  <article class="palestra">
+    <p class="palestra-meta">
+      <span>{{ $d.Format "02/01/2006" }}</span>
+      <span>{{ if eq .tipo "painel" }}{{ if $en }}Panel{{ else }}Painel{{ end }}{{ else if eq .tipo "seminario" }}{{ if $en }}Seminar{{ else }}Seminário{{ end }}{{ else }}{{ if $en }}Talk{{ else }}Palestra{{ end }}{{ end }}</span>
+    </p>
+    <h3>{{ if $en }}{{ .titulo_en | default .titulo }}{{ else }}{{ .titulo }}{{ end }}</h3>
+    <p class="palestra-evento">{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .evento }}</a>{{ else }}{{ .evento }}{{ end }}{{ with .local }} · {{ . }}{{ end }}</p>
+    {{ with (cond $en .resumo_en .resumo) }}<p>{{ . }}</p>{{ end }}
+    {{ with .video }}<p class="palestra-video"><a href="https://www.youtube.com/watch?v={{ . }}" target="_blank" rel="noopener">▶ {{ if $en }}Watch{{ else }}Assistir{{ end }}</a></p>{{ end }}
+  </article>
+{{- end }}
+</div>

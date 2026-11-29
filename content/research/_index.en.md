@@ -124,6 +124,10 @@ My research combines architectural analysis, solution development, experimentati
 
 Explore my scientific output, including journal articles, conference papers and other contributions, on the [Publications](/publications/) page.
 
+## Talks
+
+See the [talks and seminars]({{< relref "talks" >}}) on processing in memory and computer architecture.
+
 ## Projects
 
 See the [research projects]({{< relref "projects" >}}) I have worked on, including the CNPq PQ project on smart memories.
