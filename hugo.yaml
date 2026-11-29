@@ -22,21 +22,18 @@ languages:
         - name: "Publicações"
           pageRef: "/publications"
           weight: 3
-        - name: "Palestras"
-          pageRef: "/talks"
-          weight: 4
         - name: "Ensino"
           pageRef: "/teaching"
-          weight: 5
+          weight: 4
         - name: "Pessoas"
           pageRef: "/people"
-          weight: 6
+          weight: 5
         - name: "Novos pesquisadores"
           pageRef: "/students"
-          weight: 7
+          weight: 6
         - name: "Vídeos"
           pageRef: "/videos"
-          weight: 8
+          weight: 7
   en:
     languageName: "English"
     languageCode: "en-us"
@@ -53,21 +50,18 @@ languages:
         - name: "Publications"
           pageRef: "/publications"
           weight: 3
-        - name: "Talks"
-          pageRef: "/talks"
-          weight: 4
         - name: "Teaching"
           pageRef: "/teaching"
-          weight: 5
+          weight: 4
         - name: "People"
           pageRef: "/people"
-          weight: 6
+          weight: 5
         - name: "New researchers"
           pageRef: "/students"
-          weight: 7
+          weight: 6
         - name: "Videos"
           pageRef: "/videos"
-          weight: 8
+          weight: 7
 
 enableRobotsTXT: true
 disableKinds: ["taxonomy", "term"]
