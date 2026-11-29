@@ -19,7 +19,8 @@ política de autoarquivamento. Use para anais abertos, preprints e trabalhos seu
 Se o site pedir login ou bloquear robôs, o script avisa e você baixa pelo navegador, salvando como
 static/pdf/<chave>.pdf.
 """
-import argparse, ssl, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse
+import re, ssl, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,6 +47,20 @@ def baixar(url):
         tipo = r.headers.get("Content-Type", "")
     return dados, tipo
 
+
+
+def resolver_ojs(url):
+    """Se `url` for a página de um artigo OJS (ex.: sol.sbc.org.br/.../article/view/123),
+    devolve o link direto do PDF lido da meta tag citation_pdf_url; senão devolve a própria url."""
+    if "/article/view/" not in url:
+        return url
+    try:
+        html, _ = baixar(url)
+    except (urllib.error.URLError, TimeoutError, OSError):
+        return url
+    m = re.search(rb'name="citation_pdf_url"\s+content="([^"]+)"', html) or \
+        re.search(rb'content="([^"]+)"\s+name="citation_pdf_url"', html)
+    return m.group(1).decode().replace("&amp;", "&") if m else url
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -79,7 +94,7 @@ def main():
         if a.dry_run:
             continue
         try:
-            dados, tipo = baixar(url)
+            dados, tipo = baixar(resolver_ojs(url))
         except (urllib.error.URLError, TimeoutError, OSError) as ex:
             print(f"    FALHOU: {ex}\n    -> baixe pelo navegador e salve como {destino.relative_to(ROOT) if ROOT in destino.parents else destino}")
             falhas += 1

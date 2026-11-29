@@ -411,8 +411,20 @@
      ],
      "year": 2025,
      "venue": "Anais do XXV Simpósio Brasileiro de Cibersegurança (SBSeg 2025)",
-     "links": [],
-     "bibtex": "@inproceedings{2025-SBSEG-Silva,\n  author = {Felipe Duarte Silva and\n                 Marco Antonio Zanata Alves and\n                 Paulo Lisboa de Almeida and\n                 Andr{\\'e} Gr{\\'e}gio},\n  title = {{DNApp}: Desafios de Manuten{\\c{c}}{\\~a}o da Integridade em Hosts via Caracteriza{\\c{c}}{\\~a}o de Aplica{\\c{c}}{\\~o}es baseada em Instru{\\c{c}}{\\~o}es},\n  booktitle = {Anais do XXV Simp{\\'o}sio Brasileiro de Ciberseguran{\\c{c}}a (SBSeg 2025)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2025},\n}"
+     "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2025-SBSEG-Silva.pdf",
+       "kind": "pdf"
+      },
+      {
+       "label": "DOI",
+       "url": "https://doi.org/10.5753/sbseg.2025.11435",
+       "kind": "doi"
+      }
+     ],
+     "pages": "1027--1034",
+     "bibtex": "@inproceedings{2025-SBSEG-Silva,\n  author = {Felipe Duarte Silva and\n                 Marco Antonio Zanata Alves and\n                 Paulo Lisboa de Almeida and\n                 Andr{\\'e} Gr{\\'e}gio},\n  title = {{DNApp}: Desafios de Manuten{\\c{c}}{\\~a}o da Integridade em Hosts via Caracteriza{\\c{c}}{\\~a}o de Aplica{\\c{c}}{\\~o}es baseada em Instru{\\c{c}}{\\~o}es},\n  booktitle = {Anais do XXV Simp{\\'o}sio Brasileiro de Ciberseguran{\\c{c}}a (SBSeg 2025)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2025},\n  pages = {1027--1034},\n  doi = {10.5753/sbseg.2025.11435},\n}"
     },
     {
      "key": "2025-ERADRS-Brito",
@@ -425,8 +437,20 @@
      ],
      "year": 2025,
      "venue": "Anais da XXV Escola Regional de Alto Desempenho da Região Sul (ERAD-RS 2025)",
-     "links": [],
-     "bibtex": "@inproceedings{2025-ERADRS-Brito,\n  author = {Gabriel Gioia de Brito and\n                 Marco Antonio Zanata Alves},\n  title = {Avalia{\\c{c}}{\\~a}o de alternativas para parametriza{\\c{c}}{\\~a}o de simuladores: um estudo de caso aplicado ao {SiNUCA3}},\n  booktitle = {Anais da XXV Escola Regional de Alto Desempenho da Regi{\\~a}o Sul (ERAD-RS 2025)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2025},\n}"
+     "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2025-ERADRS-Brito.pdf",
+       "kind": "pdf"
+      },
+      {
+       "label": "DOI",
+       "url": "https://doi.org/10.5753/eradrs.2025.6514",
+       "kind": "doi"
+      }
+     ],
+     "pages": "37--40",
+     "bibtex": "@inproceedings{2025-ERADRS-Brito,\n  author = {Gabriel Gioia de Brito and\n                 Marco Antonio Zanata Alves},\n  title = {Avalia{\\c{c}}{\\~a}o de alternativas para parametriza{\\c{c}}{\\~a}o de simuladores: um estudo de caso aplicado ao {SiNUCA3}},\n  booktitle = {Anais da XXV Escola Regional de Alto Desempenho da Regi{\\~a}o Sul (ERAD-RS 2025)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2025},\n  pages = {37--40},\n  doi = {10.5753/eradrs.2025.6514},\n}"
     }
    ]
   },
@@ -615,8 +639,20 @@
      ],
      "year": 2024,
      "venue": "Anais do XXIV Simpósio Brasileiro de Segurança da Informação e de Sistemas Computacionais (SBSeg 2024)",
-     "links": [],
-     "bibtex": "@inproceedings{2024-SBSEG-Torres,\n  author = {Cl{\\'a}udio Torres J{\\'u}nior and\n                 Jorge Correia and\n                 Jo{\\~a}o Pincovscy and\n                 Marco Antonio Zanata Alves and\n                 Andr{\\'e} Gr{\\'e}gio},\n  title = {Observa{\\c{c}}{\\~a}o de Ataques contra a Mem{\\'o}ria do Kernel Android: Desafios e Solu{\\c{c}}{\\~o}es},\n  booktitle = {Anais do XXIV Simp{\\'o}sio Brasileiro de Seguran{\\c{c}}a da Informa{\\c{c}}{\\~a}o e de Sistemas Computacionais (SBSeg 2024)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2024},\n}"
+     "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2024-SBSEG-Torres.pdf",
+       "kind": "pdf"
+      },
+      {
+       "label": "DOI",
+       "url": "https://doi.org/10.5753/sbseg.2024.241778",
+       "kind": "doi"
+      }
+     ],
+     "pages": "492--507",
+     "bibtex": "@inproceedings{2024-SBSEG-Torres,\n  author = {Cl{\\'a}udio Torres J{\\'u}nior and\n                 Jorge Correia and\n                 Jo{\\~a}o Pincovscy and\n                 Marco Antonio Zanata Alves and\n                 Andr{\\'e} Gr{\\'e}gio},\n  title = {Observa{\\c{c}}{\\~a}o de Ataques contra a Mem{\\'o}ria do Kernel Android: Desafios e Solu{\\c{c}}{\\~o}es},\n  booktitle = {Anais do XXIV Simp{\\'o}sio Brasileiro de Seguran{\\c{c}}a da Informa{\\c{c}}{\\~a}o e de Sistemas Computacionais (SBSeg 2024)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2024},\n  pages = {492--507},\n  doi = {10.5753/sbseg.2024.241778},\n}"
     },
     {
      "key": "2024-CPAM-Pavam",
@@ -917,19 +953,31 @@
      "bibtex": "@mastersthesis{2023-UFPR-Candido,\n  author = {Matheus Justino Candido},\n  title = {Estima{\\c{c}}{\\~a}o da quantidade de precipita{\\c{c}}{\\~a}o com algoritmos de aprendizado de m{\\'a}quina},\n  school = {UFPR},\n  type = {Especialização},\n  year = {2023},\n}"
     },
     {
-     "key": "2023-ERADRS-Pontte",
+     "key": "2023-ERADRS-Ponte",
      "type": "inproceedings",
      "category": "abstract",
      "title": "Proposta para o uso de Contadores de Performance em Hardware para detecção de Malware",
      "authors": [
-      "Bruno Dal Pontte",
+      "Bruno Dal Ponte",
       "Simone Dominico",
       "Marco Antonio Zanata Alves"
      ],
      "year": 2023,
      "venue": "Anais da XXIII Escola Regional de Alto Desempenho da Região Sul (ERAD-RS 2023)",
-     "links": [],
-     "bibtex": "@inproceedings{2023-ERADRS-Pontte,\n  author = {Bruno Dal Pontte and\n                 Simone Dominico and\n                 Marco Antonio Zanata Alves},\n  title = {Proposta para o uso de Contadores de Performance em Hardware para detec{\\c{c}}{\\~a}o de Malware},\n  booktitle = {Anais da XXIII Escola Regional de Alto Desempenho da Regi{\\~a}o Sul (ERAD-RS 2023)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2023},\n}"
+     "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2023-ERADRS-Ponte.pdf",
+       "kind": "pdf"
+      },
+      {
+       "label": "DOI",
+       "url": "https://doi.org/10.5753/eradrs.2023.229678",
+       "kind": "doi"
+      }
+     ],
+     "pages": "77--80",
+     "bibtex": "@inproceedings{2023-ERADRS-Ponte,\n  author = {Bruno Dal Ponte and\n                 Simone Dominico and\n                 Marco Antonio Zanata Alves},\n  title = {Proposta para o uso de Contadores de Performance em Hardware para detec{\\c{c}}{\\~a}o de Malware},\n  booktitle = {Anais da XXIII Escola Regional de Alto Desempenho da Regi{\\~a}o Sul (ERAD-RS 2023)},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  year = {2023},\n  pages = {77--80},\n  doi = {10.5753/eradrs.2023.229678},\n}"
     }
    ]
   },
