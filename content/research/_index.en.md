@@ -131,6 +131,6 @@ See the [talks and seminars]({{< relref "talks" >}}) on processing in memory and
 
 ## Projects
 
-Funded or institutional research projects (source: Lattes). To add a project, edit `data/projetos.json`.
+Funded or institutional research projects.
 
 {{< projetos >}}

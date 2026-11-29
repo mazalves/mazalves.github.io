@@ -131,6 +131,6 @@ Veja as [palestras e seminários]({{< relref "talks" >}}) sobre processamento em
 
 ## Projetos
 
-Projetos de pesquisa com financiamento ou integração institucional (fonte: Lattes). Para incluir um projeto novo, edite `data/projetos.json`.
+Projetos de pesquisa com financiamento ou integração institucional.
 
 {{< projetos >}}

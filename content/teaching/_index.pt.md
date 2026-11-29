@@ -6,7 +6,7 @@ aliases:
   - "/ensino/"
 ---
 
-As tabelas abaixo são geradas a partir do SIGA (`data/ensino.json`, via `scripts/siga_para_json.py`) e mostram apenas disciplina, período e ementa. Algumas disciplinas têm página própria com material de apoio.
+As tabelas abaixo mostram as disciplinas ministradas, com período e ementa. Algumas disciplinas têm página própria com material de apoio.
 
 ## Material das disciplinas
 

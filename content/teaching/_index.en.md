@@ -4,7 +4,7 @@ description: "Undergraduate and graduate courses taught at UFPR: computer archit
 draft: false
 ---
 
-The tables below are generated from SIGA (`data/ensino.json`, via `scripts/siga_para_json.py`) and list only course, period and syllabus. Some courses have their own page with support material.
+The tables below list the courses taught, with period and syllabus. Some courses have their own page with support material.
 
 ## Course material
 
