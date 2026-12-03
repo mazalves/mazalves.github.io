@@ -187,7 +187,7 @@
      "key": "2026-UFPR-Nunes",
      "type": "mastersthesis",
      "category": "thesis",
-     "title": "MAGRID: pipeline guiada por marcadores para caracterização celular sem isolamento prévio em scRNA-seq",
+     "title": "MAGRID: A Marker-Guided Discovery–Refinement Pipeline for Cell Characterization Without Prior Isolation in Single-Cell RNA Sequencing",
      "authors": [
       "Bruno Sime Ferreira Nunes"
      ],
@@ -195,13 +195,19 @@
      "venue": "UFPR",
      "links": [
       {
+       "label": "PDF",
+       "url": "/pdf/2026-UFPR-Nunes.pdf",
+       "kind": "pdf"
+      },
+      {
        "label": "Slides",
        "url": "/pdf/2026-UFPR-Nunes_slides.pdf",
        "kind": "slides"
       }
      ],
      "kind": "Trabalho de Conclusão de Curso",
-     "bibtex": "@mastersthesis{2026-UFPR-Nunes,\n  author = {Bruno Sime Ferreira Nunes},\n  title = {{MAGRID}: pipeline guiada por marcadores para caracteriza{\\c{c}}{\\~a}o celular sem isolamento pr{\\'e}vio em {scRNA-seq}},\n  school = {UFPR},\n  type = {Trabalho de Conclusão de Curso},\n  year = {2026},\n}"
+     "note": "Bacharelado em Informática Biomédica. Coorientador: Tárcio Teodoro Braga.",
+     "bibtex": "@mastersthesis{2026-UFPR-Nunes,\n  author = {Bruno Sime Ferreira Nunes},\n  title = {{MAGRID}: A Marker-Guided Discovery–Refinement Pipeline for Cell Characterization Without Prior Isolation in Single-Cell {RNA} Sequencing},\n  school = {UFPR},\n  type = {Trabalho de Conclusão de Curso},\n  year = {2026},\n  note = {Bacharelado em Informática Biomédica. Coorientador: Tárcio Teodoro Braga.},\n}"
     },
     {
      "key": "2026-UFPR-Wiedmer",
@@ -214,6 +220,11 @@
      "year": 2026,
      "venue": "UFPR",
      "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2026-UFPR-Wiedmer.pdf",
+       "kind": "pdf"
+      },
       {
        "label": "Slides",
        "url": "/pdf/2026-UFPR-Wiedmer_slides.pdf",
