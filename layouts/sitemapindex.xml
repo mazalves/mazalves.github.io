@@ -1,0 +1,10 @@
+{{- /* Sitemap único (urlset) com todas as páginas pt e en; o índice padrão apontava para /pt/sitemap.xml, que não existe. */ -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- range site.Sites }}{{ range .Pages }}{{ if and (not .Params.sitemap_exclude) (ne .Sitemap.Disable true) }}
+  <url>
+    <loc>{{ .Permalink }}</loc>{{ if not .Lastmod.IsZero }}
+    <lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</lastmod>{{ end }}{{ range .AllTranslations }}
+    <xhtml:link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}" />{{ end }}
+  </url>{{ end }}{{ end }}{{ end }}
+</urlset>
