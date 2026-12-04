@@ -11,6 +11,7 @@
     </p>
     {{ with (cond $en .status_en .status) }}<p class="projeto-status"><strong>{{ if $en }}Status:{{ else }}Situação:{{ end }}</strong> {{ . }}</p>{{ end }}
     {{ with (cond $en .resumo_en .resumo) }}<p>{{ . }}</p>{{ end }}
+    {{ with .url }}<p class="projeto-colab"><a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></p>{{ end }}
     {{ with .colaboradores }}<p class="projeto-colab"><strong>{{ if $en }}Collaborators:{{ else }}Colaboradores:{{ end }}</strong> {{ . }}</p>{{ end }}
   </article>
 {{- end }}

@@ -15,6 +15,18 @@
    "colaboradores": "Moduhub Tecnologia"
   },
   {
+   "inicio": 2016,
+   "fim": 2018,
+   "papel": "Instrutor",
+   "financiador": "Intel Modern Code Partner Program (GPPD/UFRGS)",
+   "titulo": "Intel Modern Code: programação vetorial e paralela em arquiteturas Intel Xeon e Xeon Phi",
+   "titulo_en": "Intel Modern Code: vector and parallel programming on Intel Xeon and Xeon Phi architectures",
+   "resumo": "Programa de formação em programação paralela moderna coordenado pelo GPPD/UFRGS em parceria com a Intel, com 31 workshops entre 2016 e 2018. Participação como instrutor dos cursos de curta duração Intel Modern Code Programming (Módulos Básicos I e II, 2017) e coautor do capítulo publicado na ERAD-RS 2017.",
+   "resumo_en": "Training program on modern parallel programming run by GPPD/UFRGS in partnership with Intel, with 31 workshops between 2016 and 2018. Instructor of the short courses Intel Modern Code Programming (Basic Modules I and II, 2017) and co-author of the chapter published at ERAD-RS 2017.",
+   "colaboradores": "GPPD/UFRGS; Intel; E. H. M. Cruz",
+   "url": "https://www.inf.ufrgs.br/gppd/intel-modern-code/en/"
+  },
+  {
    "inicio": 2024,
    "fim": null,
    "papel": "Coordenador",

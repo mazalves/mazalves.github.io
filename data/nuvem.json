@@ -79,16 +79,16 @@
    "q": "optimize|otimização"
   },
   {
-   "en": "vector",
-   "pt": "vetorial",
+   "en": "techniques",
+   "pt": "técnicas",
    "n": 8,
-   "q": "vector|vetorial"
+   "q": "técnicas|technique|techniques"
   },
   {
    "en": "parallel",
    "pt": "paralelo",
-   "n": 9,
-   "q": "parallel|paralelo|paralelas"
+   "n": 10,
+   "q": "parallel|paralelo|paralelas|paralela"
   },
   {
    "en": "instructions",
@@ -147,7 +147,7 @@
   {
    "en": "architecture",
    "pt": "arquitetura",
-   "n": 26,
+   "n": 27,
    "q": "arquiteturas|architecture|architectures|arquitetura"
   },
   {
@@ -217,10 +217,10 @@
    "q": "mapping|mapeamento"
   },
   {
-   "en": "techniques",
-   "pt": "técnicas",
-   "n": 8,
-   "q": "técnicas|technique|techniques"
+   "en": "vector",
+   "pt": "vetorial",
+   "n": 9,
+   "q": "vector|vetorial"
   },
   {
    "en": "memory access",

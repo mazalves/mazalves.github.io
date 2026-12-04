@@ -1,5 +1,5 @@
 {
- "count": 195,
+ "count": 196,
  "years": [
   {
    "year": 2026,
@@ -19,7 +19,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2026-JPM-Santos.pdf",
+       "url": "https://jpm.ufpr.br/wp-content/uploads/2026/11/11-1.pdf",
        "kind": "pdf"
       },
       {
@@ -48,7 +48,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2026-JPM-Brito.pdf",
+       "url": "https://jpm.ufpr.br/wp-content/uploads/2026/11/12.pdf",
        "kind": "pdf"
       },
       {
@@ -425,7 +425,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2025-SBSEG-Silva.pdf",
+       "url": "https://sol.sbc.org.br/index.php/sbseg/article/view/36677",
        "kind": "pdf"
       },
       {
@@ -451,7 +451,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2025-ERADRS-Brito.pdf",
+       "url": "https://sol.sbc.org.br/index.php/eradrs/article/view/35353",
        "kind": "pdf"
       },
       {
@@ -564,11 +564,6 @@
      "venue": "UFPR",
      "links": [
       {
-       "label": "PDF",
-       "url": "/pdf/2024-UFPR-Pavam.pdf",
-       "kind": "pdf"
-      },
-      {
        "label": "Link",
        "url": "https://hdl.handle.net/1884/94571",
        "kind": "link"
@@ -653,7 +648,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2024-SBSEG-Torres.pdf",
+       "url": "https://sol.sbc.org.br/index.php/sbseg/article/view/30045",
        "kind": "pdf"
       },
       {
@@ -978,7 +973,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2023-ERADRS-Ponte.pdf",
+       "url": "https://sol.sbc.org.br/index.php/eradrs/article/view/24506",
        "kind": "pdf"
       },
       {
@@ -1684,11 +1679,6 @@
      "venue": "UFPR",
      "links": [
       {
-       "label": "PDF",
-       "url": "/pdf/2022-UFPR-Sokulski.pdf",
-       "kind": "pdf"
-      },
-      {
        "label": "Slides",
        "url": "/pdf/2022-UFPR-Sokulski_slides.pdf",
        "kind": "slides"
@@ -1782,11 +1772,6 @@
      "venue": "UFPR",
      "links": [
       {
-       "label": "PDF",
-       "url": "/pdf/2022-UFPR-Dominico.pdf",
-       "kind": "pdf"
-      },
-      {
        "label": "Slides",
        "url": "/pdf/2022-UFPR-Dominico_slides.pdf",
        "kind": "slides"
@@ -1811,11 +1796,6 @@
      "year": 2022,
      "venue": "UFPR",
      "links": [
-      {
-       "label": "PDF",
-       "url": "/pdf/2022-UFPR-Bravo.pdf",
-       "kind": "pdf"
-      },
       {
        "label": "Vídeo",
        "url": "https://youtu.be/2IMAwFZKvTI?list=PL_9px37PNj6pfjSdRK35zxhLBz6t_F_9f",
@@ -3051,6 +3031,11 @@
        "kind": "pdf"
       },
       {
+       "label": "Slides",
+       "url": "/pdf/2019-UFRGS-Santos_slides.pdf",
+       "kind": "slides"
+      },
+      {
        "label": "Link",
        "url": "http://hdl.handle.net/10183/206348",
        "kind": "link"
@@ -3813,6 +3798,25 @@
      ],
      "kind": "Trabalho de Conclusão de Curso",
      "bibtex": "@mastersthesis{2017-UFPR-Cordeiro,\n  author = {Aline Santana Cordeiro},\n  title = {Intrinsics-HMC: geração automática de traços de simulação para arquiteturas de processamento em memória},\n  school = {UFPR},\n  type = {Trabalho de Conclusão de Curso},\n  year = {2017},\n}"
+    },
+    {
+     "key": "2017-ERADRS-Serpa",
+     "type": "incollection",
+     "category": "paper",
+     "title": "Intel Modern Code: Programação Vetorial e Paralela em Arquiteturas Intel Xeon e Xeon Phi",
+     "authors": [
+      "M. S. Serpa",
+      "J. L. Bez",
+      "Eduardo H. M. Cruz",
+      "Matthias Diener",
+      "Marco A. Z. Alves",
+      "Philippe O. A. Navaux"
+     ],
+     "year": 2017,
+     "venue": "ERAD-RS 2017 - Escola Regional de Alto Desempenho do Rio Grande do Sul",
+     "links": [],
+     "pages": "63--80",
+     "bibtex": "@incollection{2017-ERADRS-Serpa,\n  author = {M. S. Serpa and\n                 J. L. Bez and\n                 Eduardo H. M. Cruz and\n                 Matthias Diener and\n                 Marco A. Z. Alves and\n                 Philippe O. A. Navaux},\n  title = {Intel Modern Code: Programa{\\c{c}}{\\~a}o Vetorial e Paralela em Arquiteturas {Intel Xeon} e {Xeon Phi}},\n  booktitle = {{ERAD-RS 2017} - Escola Regional de Alto Desempenho do Rio Grande do Sul},\n  publisher = {Sociedade Brasileira de Computa{\\c{c}}{\\~a}o (SBC)},\n  address = {Porto Alegre - RS},\n  edition = {1},\n  pages = {63--80},\n  year = {2017},\n}"
     }
    ]
   },
