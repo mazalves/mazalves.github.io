@@ -19,7 +19,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "https://jpm.ufpr.br/wp-content/uploads/2026/11/11-1.pdf",
+       "url": "/pdf/2026-JPM-Santos.pdf",
        "kind": "pdf"
       },
       {
@@ -48,7 +48,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "https://jpm.ufpr.br/wp-content/uploads/2026/11/12.pdf",
+       "url": "/pdf/2026-JPM-Brito.pdf",
        "kind": "pdf"
       },
       {
@@ -425,7 +425,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "https://sol.sbc.org.br/index.php/sbseg/article/view/36677",
+       "url": "/pdf/2025-SBSEG-Silva.pdf",
        "kind": "pdf"
       },
       {
@@ -451,7 +451,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "https://sol.sbc.org.br/index.php/eradrs/article/view/35353",
+       "url": "/pdf/2025-ERADRS-Brito.pdf",
        "kind": "pdf"
       },
       {
@@ -564,6 +564,11 @@
      "venue": "UFPR",
      "links": [
       {
+       "label": "PDF",
+       "url": "/pdf/2024-UFPR-Pavam.pdf",
+       "kind": "pdf"
+      },
+      {
        "label": "Link",
        "url": "https://hdl.handle.net/1884/94571",
        "kind": "link"
@@ -648,7 +653,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "https://sol.sbc.org.br/index.php/sbseg/article/view/30045",
+       "url": "/pdf/2024-SBSEG-Torres.pdf",
        "kind": "pdf"
       },
       {
@@ -973,7 +978,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "https://sol.sbc.org.br/index.php/eradrs/article/view/24506",
+       "url": "/pdf/2023-ERADRS-Ponte.pdf",
        "kind": "pdf"
       },
       {
@@ -1679,6 +1684,11 @@
      "venue": "UFPR",
      "links": [
       {
+       "label": "PDF",
+       "url": "/pdf/2022-UFPR-Sokulski.pdf",
+       "kind": "pdf"
+      },
+      {
        "label": "Slides",
        "url": "/pdf/2022-UFPR-Sokulski_slides.pdf",
        "kind": "slides"
@@ -1772,6 +1782,11 @@
      "venue": "UFPR",
      "links": [
       {
+       "label": "PDF",
+       "url": "/pdf/2022-UFPR-Dominico.pdf",
+       "kind": "pdf"
+      },
+      {
        "label": "Slides",
        "url": "/pdf/2022-UFPR-Dominico_slides.pdf",
        "kind": "slides"
@@ -1796,6 +1811,11 @@
      "year": 2022,
      "venue": "UFPR",
      "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2022-UFPR-Bravo.pdf",
+       "kind": "pdf"
+      },
       {
        "label": "Vídeo",
        "url": "https://youtu.be/2IMAwFZKvTI?list=PL_9px37PNj6pfjSdRK35zxhLBz6t_F_9f",
