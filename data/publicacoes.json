@@ -1,5 +1,5 @@
 {
- "count": 196,
+ "count": 197,
  "years": [
   {
    "year": 2026,
@@ -307,6 +307,28 @@
      "links": [],
      "note": "Artigo aceito",
      "bibtex": "@article{2026-IJCAE-Galante,\n  author = {Guilherme Galante and\n                 Claudio Schepke and\n                 Rodrigo da Rosa Righi and\n                 Guilherme Pi{\\^e}gas Koslovski and\n                 Maur{\\'\\i}cio Aronne Pillon and\n                 Lucas Mello Schnorr and\n                 Arthur Francisco Lorenzon and\n                 Philippe O. A. Navaux and\n                 M{\\'a}rcio Castro and\n                 C{\\'e}sar A. F. De Rose and\n                 Tiago Ferreto and\n                 Marco Antonio Zanata Alves and\n                 Jo{\\~a}o V. F. Lima and\n                 Gerson Geraldo H. Cavalheiro},\n  title = {Ensino de Processamento de Alto Desempenho nos Cursos de Gradua{\\c{c}}{\\~a}o do Sul do Brasil: Desafios e Li{\\c{c}}{\\~o}es Aprendidas},\n  journal = {International Journal of Computer Architecture Education (IJCAE)},\n  issn = {2316-9915},\n  year = {2026},\n  note = {Artigo aceito},\n}"
+    },
+    {
+     "key": "2026-ICIT-Salmen",
+     "type": "inproceedings",
+     "category": "paper",
+     "title": "Latency-Aware Industrial CPS for Connected Mobility: Real-Time Benchmarks from NMPC to Edge Lookup Policies",
+     "authors": [
+      "Arnon Bruno Ventrilho Salmen",
+      "Marco Antonio Zanata Alves",
+      "Luiz Eduardo Soares de Oliveira"
+     ],
+     "year": 2026,
+     "venue": "2026 IEEE International Conference on Industrial Technology (ICIT)",
+     "links": [
+      {
+       "label": "DOI",
+       "url": "https://doi.org/10.1109/ICIT64854.2026.11491157",
+       "kind": "doi"
+      }
+     ],
+     "pages": "1--6",
+     "bibtex": "@inproceedings{2026-ICIT-Salmen,\n  author = {Arnon Bruno Ventrilho Salmen and Marco Antonio Zanata Alves and Luiz Eduardo Soares de Oliveira},\n  title = {Latency-Aware Industrial {CPS} for Connected Mobility: Real-Time Benchmarks from {NMPC} to Edge Lookup Policies},\n  booktitle = {2026 IEEE International Conference on Industrial Technology (ICIT)},\n  address = {Monterrey, Mexico},\n  pages = {1--6},\n  publisher = {{IEEE}},\n  year = {2026},\n  month = {mar},\n  doi = {10.1109/ICIT64854.2026.11491157},\n}"
     }
    ]
   },
