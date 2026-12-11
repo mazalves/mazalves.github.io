@@ -1,5 +1,5 @@
 {
- "count": 197,
+ "count": 196,
  "years": [
   {
    "year": 2026,
@@ -19,7 +19,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2026-JPM-Santos.pdf",
+       "url": "https://jpm.ufpr.br/wp-content/uploads/2026/11/11-1.pdf",
        "kind": "pdf"
       },
       {
@@ -48,7 +48,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2026-JPM-Brito.pdf",
+       "url": "https://jpm.ufpr.br/wp-content/uploads/2026/11/12.pdf",
        "kind": "pdf"
       },
       {
@@ -307,28 +307,6 @@
      "links": [],
      "note": "Artigo aceito",
      "bibtex": "@article{2026-IJCAE-Galante,\n  author = {Guilherme Galante and\n                 Claudio Schepke and\n                 Rodrigo da Rosa Righi and\n                 Guilherme Pi{\\^e}gas Koslovski and\n                 Maur{\\'\\i}cio Aronne Pillon and\n                 Lucas Mello Schnorr and\n                 Arthur Francisco Lorenzon and\n                 Philippe O. A. Navaux and\n                 M{\\'a}rcio Castro and\n                 C{\\'e}sar A. F. De Rose and\n                 Tiago Ferreto and\n                 Marco Antonio Zanata Alves and\n                 Jo{\\~a}o V. F. Lima and\n                 Gerson Geraldo H. Cavalheiro},\n  title = {Ensino de Processamento de Alto Desempenho nos Cursos de Gradua{\\c{c}}{\\~a}o do Sul do Brasil: Desafios e Li{\\c{c}}{\\~o}es Aprendidas},\n  journal = {International Journal of Computer Architecture Education (IJCAE)},\n  issn = {2316-9915},\n  year = {2026},\n  note = {Artigo aceito},\n}"
-    },
-    {
-     "key": "2026-ICIT-Salmen",
-     "type": "inproceedings",
-     "category": "paper",
-     "title": "Latency-Aware Industrial CPS for Connected Mobility: Real-Time Benchmarks from NMPC to Edge Lookup Policies",
-     "authors": [
-      "Arnon Bruno Ventrilho Salmen",
-      "Marco Antonio Zanata Alves",
-      "Luiz Eduardo Soares de Oliveira"
-     ],
-     "year": 2026,
-     "venue": "2026 IEEE International Conference on Industrial Technology (ICIT)",
-     "links": [
-      {
-       "label": "DOI",
-       "url": "https://doi.org/10.1109/ICIT64854.2026.11491157",
-       "kind": "doi"
-      }
-     ],
-     "pages": "1--6",
-     "bibtex": "@inproceedings{2026-ICIT-Salmen,\n  author = {Arnon Bruno Ventrilho Salmen and Marco Antonio Zanata Alves and Luiz Eduardo Soares de Oliveira},\n  title = {Latency-Aware Industrial {CPS} for Connected Mobility: Real-Time Benchmarks from {NMPC} to Edge Lookup Policies},\n  booktitle = {2026 IEEE International Conference on Industrial Technology (ICIT)},\n  address = {Monterrey, Mexico},\n  pages = {1--6},\n  publisher = {{IEEE}},\n  year = {2026},\n  month = {mar},\n  doi = {10.1109/ICIT64854.2026.11491157},\n}"
     }
    ]
   },
@@ -447,7 +425,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2025-SBSEG-Silva.pdf",
+       "url": "https://sol.sbc.org.br/index.php/sbseg/article/view/36677",
        "kind": "pdf"
       },
       {
@@ -473,7 +451,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2025-ERADRS-Brito.pdf",
+       "url": "https://sol.sbc.org.br/index.php/eradrs/article/view/35353",
        "kind": "pdf"
       },
       {
@@ -586,11 +564,6 @@
      "venue": "UFPR",
      "links": [
       {
-       "label": "PDF",
-       "url": "/pdf/2024-UFPR-Pavam.pdf",
-       "kind": "pdf"
-      },
-      {
        "label": "Link",
        "url": "https://hdl.handle.net/1884/94571",
        "kind": "link"
@@ -675,7 +648,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2024-SBSEG-Torres.pdf",
+       "url": "https://sol.sbc.org.br/index.php/sbseg/article/view/30045",
        "kind": "pdf"
       },
       {
@@ -760,6 +733,11 @@
      "venue": "Database and Expert Systems Applications - 34th International Conference, DEXA 2023, Penang, Malaysia, August 28-30, 2023, Proceedings, Part I",
      "links": [
       {
+       "label": "PDF",
+       "url": "/pdf/2023-DEXA-Dominico.pdf",
+       "kind": "pdf"
+      },
+      {
        "label": "DOI",
        "url": "https://doi.org/10.1007/978-3-031-39847-6_15",
        "kind": "doi"
@@ -810,6 +788,11 @@
      "year": 2023,
      "venue": "35th IEEE International Symposium on Computer Architecture and High Performance Computing, SBAC-PAD 2023, Porto Alegre, Brazil, October 17-20, 2023",
      "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2023-SBAC-PAD-Santos.pdf",
+       "kind": "pdf"
+      },
       {
        "label": "DOI",
        "url": "https://doi.org/10.1109/SBAC-PAD59825.2023.00010",
@@ -1000,7 +983,7 @@
      "links": [
       {
        "label": "PDF",
-       "url": "/pdf/2023-ERADRS-Ponte.pdf",
+       "url": "https://sol.sbc.org.br/index.php/eradrs/article/view/24506",
        "kind": "pdf"
       },
       {
@@ -1293,6 +1276,11 @@
      "year": 2022,
      "venue": "CoRR",
      "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2022-ARXIV-Alves.pdf",
+       "kind": "pdf"
+      },
       {
        "label": "DOI",
        "url": "https://doi.org/10.48550/ARXIV.2203.14882",
@@ -1706,11 +1694,6 @@
      "venue": "UFPR",
      "links": [
       {
-       "label": "PDF",
-       "url": "/pdf/2022-UFPR-Sokulski.pdf",
-       "kind": "pdf"
-      },
-      {
        "label": "Slides",
        "url": "/pdf/2022-UFPR-Sokulski_slides.pdf",
        "kind": "slides"
@@ -1804,11 +1787,6 @@
      "venue": "UFPR",
      "links": [
       {
-       "label": "PDF",
-       "url": "/pdf/2022-UFPR-Dominico.pdf",
-       "kind": "pdf"
-      },
-      {
        "label": "Slides",
        "url": "/pdf/2022-UFPR-Dominico_slides.pdf",
        "kind": "slides"
@@ -1833,11 +1811,6 @@
      "year": 2022,
      "venue": "UFPR",
      "links": [
-      {
-       "label": "PDF",
-       "url": "/pdf/2022-UFPR-Bravo.pdf",
-       "kind": "pdf"
-      },
       {
        "label": "Vídeo",
        "url": "https://youtu.be/2IMAwFZKvTI?list=PL_9px37PNj6pfjSdRK35zxhLBz6t_F_9f",
@@ -3420,6 +3393,11 @@
      "year": 2018,
      "venue": "VIII Brazilian Symposium on Computing Systems Engineering, SBESC 2018, Salvador, Brazil, November 5-8, 2018",
      "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2018-SBESC-Sokulski.pdf",
+       "kind": "pdf"
+      },
       {
        "label": "DOI",
        "url": "https://doi.org/10.1109/SBESC.2018.00046",
