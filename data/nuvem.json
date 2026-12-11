@@ -7,52 +7,52 @@
    "q": "hpc"
   },
   {
+   "en": "predictors",
+   "pt": "predictors",
+   "n": 4,
+   "q": "predictors"
+  },
+  {
+   "en": "nowcasting",
+   "pt": "nowcasting",
+   "n": 4,
+   "q": "nowcasting"
+  },
+  {
+   "en": "many-core",
+   "pt": "many-core",
+   "n": 4,
+   "q": "many-core"
+  },
+  {
+   "en": "execution",
+   "pt": "execution",
+   "n": 4,
+   "q": "execution"
+  },
+  {
+   "en": "dataset",
+   "pt": "dataset",
+   "n": 4,
+   "q": "dataset"
+  },
+  {
+   "en": "computation",
+   "pt": "computation",
+   "n": 4,
+   "q": "computation"
+  },
+  {
+   "en": "SIMD",
+   "pt": "SIMD",
+   "n": 4,
+   "q": "simd"
+  },
+  {
    "en": "real-time",
    "pt": "tempo real",
-   "n": 4,
+   "n": 5,
    "q": "real-time"
-  },
-  {
-   "en": "operations",
-   "pt": "operations",
-   "n": 4,
-   "q": "operations"
-  },
-  {
-   "en": "monitoring",
-   "pt": "monitoring",
-   "n": 4,
-   "q": "monitoring"
-  },
-  {
-   "en": "lightning",
-   "pt": "lightning",
-   "n": 4,
-   "q": "lightning"
-  },
-  {
-   "en": "desafios",
-   "pt": "desafios",
-   "n": 4,
-   "q": "desafios"
-  },
-  {
-   "en": "coral",
-   "pt": "coral",
-   "n": 4,
-   "q": "coral"
-  },
-  {
-   "en": "chip",
-   "pt": "chip",
-   "n": 4,
-   "q": "chip"
-  },
-  {
-   "en": "DRAM",
-   "pt": "DRAM",
-   "n": 4,
-   "q": "dram"
   },
   {
    "en": "hash",
@@ -253,46 +253,46 @@
    "q": "precipitação|precipitation"
   },
   {
-   "en": "SIMD",
-   "pt": "SIMD",
+   "en": "DRAM",
+   "pt": "DRAM",
    "n": 4,
-   "q": "simd"
+   "q": "dram"
   },
   {
-   "en": "computation",
-   "pt": "computation",
+   "en": "chip",
+   "pt": "chip",
    "n": 4,
-   "q": "computation"
+   "q": "chip"
   },
   {
-   "en": "dataset",
-   "pt": "dataset",
+   "en": "coral",
+   "pt": "coral",
    "n": 4,
-   "q": "dataset"
+   "q": "coral"
   },
   {
-   "en": "execution",
-   "pt": "execution",
+   "en": "desafios",
+   "pt": "desafios",
    "n": 4,
-   "q": "execution"
+   "q": "desafios"
   },
   {
-   "en": "many-core",
-   "pt": "many-core",
+   "en": "lightning",
+   "pt": "lightning",
    "n": 4,
-   "q": "many-core"
+   "q": "lightning"
   },
   {
-   "en": "nowcasting",
-   "pt": "nowcasting",
+   "en": "monitoring",
+   "pt": "monitoring",
    "n": 4,
-   "q": "nowcasting"
+   "q": "monitoring"
   },
   {
-   "en": "predictors",
-   "pt": "predictors",
+   "en": "operations",
+   "pt": "operations",
    "n": 4,
-   "q": "predictors"
+   "q": "operations"
   },
   {
    "en": "HMC",
