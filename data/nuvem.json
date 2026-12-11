@@ -1,10 +1,10 @@
 {
  "termos": [
   {
-   "en": "HPC",
-   "pt": "HPC",
+   "en": "HMC",
+   "pt": "HMC",
    "n": 3,
-   "q": "hpc"
+   "q": "hmc"
   },
   {
    "en": "predictors",
@@ -37,22 +37,22 @@
    "q": "dataset"
   },
   {
-   "en": "computation",
-   "pt": "computation",
+   "en": "computing",
+   "pt": "computing",
    "n": 4,
-   "q": "computation"
+   "q": "computing"
   },
   {
-   "en": "SIMD",
-   "pt": "SIMD",
+   "en": "chip",
+   "pt": "chip",
    "n": 4,
-   "q": "simd"
+   "q": "chip"
   },
   {
-   "en": "real-time",
-   "pt": "tempo real",
-   "n": 5,
-   "q": "real-time"
+   "en": "DRAM",
+   "pt": "DRAM",
+   "n": 4,
+   "q": "dram"
   },
   {
    "en": "hash",
@@ -121,10 +121,10 @@
    "q": "simulator|simulação|simulation|simulador"
   },
   {
-   "en": "efficiency",
-   "pt": "eficiência",
+   "en": "PIM",
+   "pt": "PIM",
    "n": 16,
-   "q": "efficient|efficiency|eficiente|eficiência"
+   "q": "processing-in-memory|pim"
   },
   {
    "en": "performance",
@@ -147,13 +147,13 @@
   {
    "en": "architecture",
    "pt": "arquitetura",
-   "n": 27,
+   "n": 28,
    "q": "arquiteturas|architecture|architectures|arquitetura"
   },
   {
    "en": "memory",
    "pt": "memória",
-   "n": 43,
+   "n": 44,
    "q": "memory|memória|memories|memórias"
   },
   {
@@ -175,10 +175,10 @@
    "q": "machine|aprendizado|aprendizagem|machines"
   },
   {
-   "en": "PIM",
-   "pt": "PIM",
-   "n": 16,
-   "q": "processing-in-memory|pim"
+   "en": "efficiency",
+   "pt": "eficiência",
+   "n": 17,
+   "q": "efficient|efficiency|eficiente|eficiência"
   },
   {
    "en": "multi-core",
@@ -219,7 +219,7 @@
   {
    "en": "vector",
    "pt": "vetorial",
-   "n": 9,
+   "n": 10,
    "q": "vector|vetorial"
   },
   {
@@ -253,16 +253,16 @@
    "q": "precipitação|precipitation"
   },
   {
-   "en": "DRAM",
-   "pt": "DRAM",
+   "en": "SIMD",
+   "pt": "SIMD",
    "n": 4,
-   "q": "dram"
+   "q": "simd"
   },
   {
-   "en": "chip",
-   "pt": "chip",
+   "en": "computation",
+   "pt": "computation",
    "n": 4,
-   "q": "chip"
+   "q": "computation"
   },
   {
    "en": "coral",
@@ -295,10 +295,10 @@
    "q": "operations"
   },
   {
-   "en": "HMC",
-   "pt": "HMC",
-   "n": 3,
-   "q": "hmc"
+   "en": "real-time",
+   "pt": "tempo real",
+   "n": 4,
+   "q": "real-time"
   }
  ]
 }
