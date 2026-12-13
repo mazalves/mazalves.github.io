@@ -1,46 +1,46 @@
 {
  "termos": [
   {
-   "en": "HMC",
-   "pt": "HMC",
+   "en": "HPC",
+   "pt": "HPC",
    "n": 3,
-   "q": "hmc"
+   "q": "hpc"
   },
   {
-   "en": "predictors",
-   "pt": "predictors",
+   "en": "real-time",
+   "pt": "tempo real",
    "n": 4,
-   "q": "predictors"
+   "q": "real-time"
   },
   {
-   "en": "nowcasting",
-   "pt": "nowcasting",
+   "en": "operations",
+   "pt": "operations",
    "n": 4,
-   "q": "nowcasting"
+   "q": "operations"
   },
   {
-   "en": "many-core",
-   "pt": "many-core",
+   "en": "monitoring",
+   "pt": "monitoring",
    "n": 4,
-   "q": "many-core"
+   "q": "monitoring"
   },
   {
-   "en": "execution",
-   "pt": "execution",
+   "en": "lightning",
+   "pt": "lightning",
    "n": 4,
-   "q": "execution"
+   "q": "lightning"
   },
   {
-   "en": "dataset",
-   "pt": "dataset",
+   "en": "desafios",
+   "pt": "desafios",
    "n": 4,
-   "q": "dataset"
+   "q": "desafios"
   },
   {
-   "en": "computing",
-   "pt": "computing",
+   "en": "coral",
+   "pt": "coral",
    "n": 4,
-   "q": "computing"
+   "q": "coral"
   },
   {
    "en": "chip",
@@ -121,10 +121,10 @@
    "q": "simulator|simulação|simulation|simulador"
   },
   {
-   "en": "PIM",
-   "pt": "PIM",
+   "en": "efficiency",
+   "pt": "eficiência",
    "n": 16,
-   "q": "processing-in-memory|pim"
+   "q": "efficient|efficiency|eficiente|eficiência"
   },
   {
    "en": "performance",
@@ -147,13 +147,13 @@
   {
    "en": "architecture",
    "pt": "arquitetura",
-   "n": 28,
+   "n": 27,
    "q": "arquiteturas|architecture|architectures|arquitetura"
   },
   {
    "en": "memory",
    "pt": "memória",
-   "n": 44,
+   "n": 43,
    "q": "memory|memória|memories|memórias"
   },
   {
@@ -175,10 +175,10 @@
    "q": "machine|aprendizado|aprendizagem|machines"
   },
   {
-   "en": "efficiency",
-   "pt": "eficiência",
-   "n": 17,
-   "q": "efficient|efficiency|eficiente|eficiência"
+   "en": "PIM",
+   "pt": "PIM",
+   "n": 16,
+   "q": "processing-in-memory|pim"
   },
   {
    "en": "multi-core",
@@ -219,7 +219,7 @@
   {
    "en": "vector",
    "pt": "vetorial",
-   "n": 10,
+   "n": 9,
    "q": "vector|vetorial"
   },
   {
@@ -265,40 +265,40 @@
    "q": "computation"
   },
   {
-   "en": "coral",
-   "pt": "coral",
+   "en": "dataset",
+   "pt": "dataset",
    "n": 4,
-   "q": "coral"
+   "q": "dataset"
   },
   {
-   "en": "desafios",
-   "pt": "desafios",
+   "en": "execution",
+   "pt": "execution",
    "n": 4,
-   "q": "desafios"
+   "q": "execution"
   },
   {
-   "en": "lightning",
-   "pt": "lightning",
+   "en": "many-core",
+   "pt": "many-core",
    "n": 4,
-   "q": "lightning"
+   "q": "many-core"
   },
   {
-   "en": "monitoring",
-   "pt": "monitoring",
+   "en": "nowcasting",
+   "pt": "nowcasting",
    "n": 4,
-   "q": "monitoring"
+   "q": "nowcasting"
   },
   {
-   "en": "operations",
-   "pt": "operations",
+   "en": "predictors",
+   "pt": "predictors",
    "n": 4,
-   "q": "operations"
+   "q": "predictors"
   },
   {
-   "en": "real-time",
-   "pt": "tempo real",
-   "n": 4,
-   "q": "real-time"
+   "en": "HMC",
+   "pt": "HMC",
+   "n": 3,
+   "q": "hmc"
   }
  ]
 }

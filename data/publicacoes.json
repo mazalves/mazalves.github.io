@@ -1,5 +1,5 @@
 {
- "count": 197,
+ "count": 196,
  "years": [
   {
    "year": 2026,
@@ -1264,31 +1264,6 @@
      "volume": "112",
      "pages": "102500",
      "bibtex": "@article{2022-COMPSEC-Botacin,\n  author = {Marcus Botacin and\n                 Felipe Duarte Domingues and\n                 Fabr{\\'{\\i}}cio Ceschin and\n                 Raphael Machnicki and\n                 Marco Antonio Zanata Alves and\n                 Paulo L{\\'{\\i}}cio de Geus and\n                 Andr{\\'{e}} Gr{\\'{e}}gio},\n  title = {AntiViruses under the microscope: {A} hands-on perspective},\n  journal = {Comput. Secur.},\n  volume = {112},\n  pages = {102500},\n  year = {2022},\n  doi = {10.1016/J.COSE.2021.102500},\n}"
-    },
-    {
-     "key": "2022-DAC-Alves",
-     "type": "inproceedings",
-     "category": "abstract",
-     "title": "Vector In Memory Architecture for simple and high efficiency computing",
-     "authors": [
-      "Marco Antonio Zanata Alves",
-      "Sairo R. dos Santos",
-      "Aline S. Cordeiro",
-      "Francis B. Moreira",
-      "Paulo C. Santos",
-      "Luigi Carro"
-     ],
-     "year": 2022,
-     "venue": "59th Design Automation Conference (DAC) - Networking Reception & Work-in-Progress Poster Session",
-     "links": [
-      {
-       "label": "Link",
-       "url": "https://59dac.conference-program.com/presentation/?id=WIP161&sess=sess263",
-       "kind": "link"
-      }
-     ],
-     "note": "Work-in-Progress Poster (WIP161)",
-     "bibtex": "@inproceedings{2022-DAC-Alves,\n  author = {Marco Antonio Zanata Alves and\n                 Sairo R. dos Santos and\n                 Aline S. Cordeiro and\n                 Francis B. Moreira and\n                 Paulo C. Santos and\n                 Luigi Carro},\n  title = {Vector In Memory Architecture for simple and high efficiency computing},\n  booktitle = {59th Design Automation Conference (DAC) - Networking Reception \\& Work-in-Progress Poster Session},\n  address = {San Francisco, CA, USA},\n  month = {jul},\n  year = {2022},\n  url = {https://59dac.conference-program.com/presentation/?id=WIP161&sess=sess263},\n  note = {Work-in-Progress Poster (WIP161)},\n}"
     },
     {
      "key": "2022-ARXIV-Alves",
