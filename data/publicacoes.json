@@ -1,5 +1,5 @@
 {
- "count": 196,
+ "count": 197,
  "years": [
   {
    "year": 2026,
@@ -233,6 +233,26 @@
      ],
      "kind": "Trabalho de Conclusão de Curso",
      "bibtex": "@mastersthesis{2026-UFPR-Wiedmer,\n  author = {Luiz Henrique Murback Wiedmer},\n  title = {An{\\'a}lise do Impacto do {LLC} no Desempenho de Sistemas com Mem{\\'o}rias {DDR5} e {HBM1}, 2, 3 e 4},\n  school = {UFPR},\n  type = {Trabalho de Conclusão de Curso},\n  year = {2026},\n}"
+    },
+    {
+     "key": "2026-UFPR-Alflen",
+     "type": "mastersthesis",
+     "category": "thesis",
+     "title": "Análise de Desempenho e Energia de Núcleos Heterogêneos ARM com Foco em Variação de Frequência e Número de Threads",
+     "authors": [
+      "Victor Matheus Alflen"
+     ],
+     "year": 2026,
+     "venue": "UFPR",
+     "links": [
+      {
+       "label": "PDF",
+       "url": "/pdf/2026-UFPR-Alflen.pdf",
+       "kind": "pdf"
+      }
+     ],
+     "kind": "Trabalho de Conclusão de Curso",
+     "bibtex": "@mastersthesis{2026-UFPR-Alflen,\n  author = {Victor Matheus Alflen},\n  title = {An{\\'a}lise de Desempenho e Energia de N{\\'u}cleos Heterog{\\^e}neos {ARM} com Foco em Varia{\\c{c}}{\\~a}o de Frequ{\\^e}ncia e N{\\'u}mero de {Threads}},\n  school = {UFPR},\n  type = {Trabalho de Conclusão de Curso},\n  year = {2026},\n}"
     },
     {
      "key": "2026-UFPR-Krugel",
@@ -567,6 +587,11 @@
        "label": "PDF",
        "url": "/pdf/2024-UFPR-Pavam.pdf",
        "kind": "pdf"
+      },
+      {
+       "label": "Slides",
+       "url": "/pdf/2024-UFPR-Pavam_slides.pdf",
+       "kind": "slides"
       },
       {
        "label": "Link",

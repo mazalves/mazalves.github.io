@@ -67,16 +67,16 @@
    "q": "mecanismo|mechanism"
   },
   {
-   "en": "energy",
-   "pt": "energia",
+   "en": "cloud",
+   "pt": "nuvem",
    "n": 6,
-   "q": "energy"
+   "q": "nuvem|cloud"
   },
   {
-   "en": "optimization",
-   "pt": "otimização",
+   "en": "memory access",
+   "pt": "acesso à memória",
    "n": 7,
-   "q": "optimize|otimização"
+   "q": "access|acesso"
   },
   {
    "en": "techniques",
@@ -97,10 +97,10 @@
    "q": "instruções|instructions|instruction"
   },
   {
-   "en": "threads",
-   "pt": "threads",
+   "en": "applications",
+   "pt": "aplicações",
    "n": 11,
-   "q": "thread|threads"
+   "q": "applications|aplicações"
   },
   {
    "en": "near-data",
@@ -129,7 +129,7 @@
   {
    "en": "performance",
    "pt": "desempenho",
-   "n": 19,
+   "n": 20,
    "q": "performance|desempenho"
   },
   {
@@ -195,14 +195,14 @@
   {
    "en": "analysis",
    "pt": "análise",
-   "n": 12,
+   "n": 13,
    "q": "análise|analysis"
   },
   {
-   "en": "applications",
-   "pt": "aplicações",
-   "n": 11,
-   "q": "applications|aplicações"
+   "en": "threads",
+   "pt": "threads",
+   "n": 12,
+   "q": "thread|threads"
   },
   {
    "en": "databases",
@@ -223,16 +223,16 @@
    "q": "vector|vetorial"
   },
   {
-   "en": "memory access",
-   "pt": "acesso à memória",
+   "en": "energy",
+   "pt": "energia",
    "n": 7,
-   "q": "access|acesso"
+   "q": "energy|energia"
   },
   {
-   "en": "cloud",
-   "pt": "nuvem",
-   "n": 6,
-   "q": "nuvem|cloud"
+   "en": "optimization",
+   "pt": "otimização",
+   "n": 7,
+   "q": "optimize|otimização"
   },
   {
    "en": "hardware",
