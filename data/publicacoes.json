@@ -249,6 +249,11 @@
        "label": "PDF",
        "url": "/pdf/2026-UFPR-Alflen.pdf",
        "kind": "pdf"
+      },
+      {
+       "label": "Slides",
+       "url": "/pdf/2026-UFPR-Alflen_slides.pdf",
+       "kind": "slides"
       }
      ],
      "kind": "Trabalho de Conclusão de Curso",
